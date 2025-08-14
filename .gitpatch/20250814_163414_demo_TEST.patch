@@ -1,0 +1,7 @@
+diff --git a/test.py b/test.py
+index b825161..a99fd51 100644
+--- a/test.py
++++ b/test.py
+@@ -1 +1 @@
+-print('hello gitpatch testing!')
++print('hello dis is aditnal line')
